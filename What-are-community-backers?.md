@@ -1,6 +1,6 @@
 # What are community backers? 
 
-Community backers are people that have agreed to be put on the [Community backers page]()
+Community backers are people that have agreed to be put on the [Community backers page](https://vaiiya.ca/project/community-backers)
 
 They may be in [The VAIIYA hub]() discord server, or not. 
 
